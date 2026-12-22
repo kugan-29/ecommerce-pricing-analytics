@@ -1,8 +1,9 @@
 <div align="center">
 
-<img src="images/title.svg" alt="E-commerce Pricing Analytics" width="100%">
+<img src="images/title.svg" alt="E-commerce Pricing Analytics: Are Amazon.in Discounts Real?" width="100%">
 
 <br>
+
 
 ![MySQL](https://img.shields.io/badge/MySQL-171717?style=for-the-badge&logo=mysql&logoColor=FFF21A)
 ![Python](https://img.shields.io/badge/Python-171717?style=for-the-badge&logo=python&logoColor=FFF21A)
