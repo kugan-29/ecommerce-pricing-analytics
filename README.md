@@ -1,9 +1,6 @@
 <div align="center">
 
-# E-commerce Pricing Analytics
-### Are Amazon.in Discounts Real?
-
-*Advertised discount vs. the price history of 33 real products*
+<img src="images/title.svg" alt="E-commerce Pricing Analytics: Are Amazon.in Discounts Real?" width="100%">
 
 <br>
 
