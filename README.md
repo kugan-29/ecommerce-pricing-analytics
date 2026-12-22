@@ -22,7 +22,7 @@
 
 <div align="center">
 
-![Dashboard](images/dashboard.png)
+![Dashboard](Pricing_dashboard.png)
 
 </div>
 
