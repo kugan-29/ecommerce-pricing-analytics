@@ -12,7 +12,9 @@
 
 <br>
 
-[**View Dashboard**](Pricing_dashboard.png) &nbsp;&nbsp;|&nbsp;&nbsp; [**Python Notebook**](fake_discount_analysis.ipynb) &nbsp;&nbsp;|&nbsp;&nbsp; [**SQL Queries**](Analysis_queries.sql)
+[**View Dashboard**](price_history_analysis.xlsx) &nbsp;&nbsp;
+[**Python Notebook**](fake_discount_analysis.ipynb) &nbsp;&nbsp;
+[**SQL Queries**](Analysis_queries.sql)
 
 </div>
 
