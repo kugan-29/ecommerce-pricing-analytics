@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/title.svg" alt="E-commerce Pricing Analytics: Are Amazon.in Discounts Real?" width="100%">
+<img src="title.svg" alt="E-commerce Pricing Analytics: Are Amazon.in Discounts Real?" width="100%">
 
 <br>
 
