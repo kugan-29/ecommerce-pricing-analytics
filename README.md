@@ -14,7 +14,7 @@
 
 <br>
 
-[**View Dashboard**](Pricing_dashboard.png) &nbsp;&nbsp;|&nbsp;&nbsp; [**Dashboard PDF**](data/Dashboard.pdf) &nbsp;&nbsp;|&nbsp;&nbsp; [**Python Notebook**](python/fake_discount_analysis.ipynb) &nbsp;&nbsp;|&nbsp;&nbsp; [**SQL Queries**](sql/Analysis_queries.sql)
+[**View Dashboard**](Pricing_dashboard.png) &nbsp;&nbsp;|&nbsp;&nbsp; [**Python Notebook**](fake_discount_analysis.ipynb) &nbsp;&nbsp;|&nbsp;&nbsp; [**SQL Queries**](Analysis_queries.sql)
 
 </div>
 
