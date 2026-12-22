@@ -5,6 +5,7 @@
 <br>
 
 
+
 ![MySQL](https://img.shields.io/badge/MySQL-171717?style=for-the-badge&logo=mysql&logoColor=FFF21A)
 ![Python](https://img.shields.io/badge/Python-171717?style=for-the-badge&logo=python&logoColor=FFF21A)
 ![Pandas](https://img.shields.io/badge/Pandas-171717?style=for-the-badge&logo=pandas&logoColor=A66BFF)
@@ -12,23 +13,22 @@
 
 <br>
 
-[**View Dashboard**](price_history_analysis.xlsx) &nbsp;&nbsp;
-[**Python Notebook**](fake_discount_analysis.ipynb) &nbsp;&nbsp;
-[**SQL Queries**](Analysis_queries.sql)
+
+[**View Dashboard**](price_history_analysis.xlsx) &nbsp;&nbsp; | [**Python Notebook**](fake_discount_analysis.ipynb) &nbsp;&nbsp; |  [**SQL Queries**](Analysis_queries.sql)
 
 </div>
 
 ---
 
-<div align="center">
-
+## 😉 VIEW THE WORK
+  
 ![Dashboard](Pricing_dashboard.png)
 
 </div>
 
 ---
 
-## The Question
+## 🤔The Question 
 
 Online stores show big "% OFF" tags. Those tags are calculated against the **MRP**, which does not always reflect what the product has actually been selling for.
 
@@ -40,7 +40,7 @@ To answer it, every product is compared against its own **90-day average price**
 
 ---
 
-## Key Findings
+## 💕Key Findings 
 
 <div align="center">
 
@@ -55,7 +55,7 @@ To answer it, every product is compared against its own **90-day average price**
 - **18 products** were priced *above* their own 90-day average on the day of the snapshot.
 - **Fashion** had the widest gap between advertised and real discount (**50.7 pts**), followed by Home Appliances (34.9 pts) and Electronics (27.7 pts).
 
-### By Category
+### 🤖By Category
 
 | Category | Products | Advertised | Real | Gap (pts) |
 |---|:---:|:---:|:---:|:---:|
@@ -63,7 +63,7 @@ To answer it, every product is compared against its own **90-day average price**
 | Home Appliances | 11 | 32.0% | -2.9% | 34.9 |
 | Fashion | 10 | 59.2% | 8.4% | 50.7 |
 
-### Verdict Split
+### 💪Verdict Split
 
 | Verdict | Products | Share |
 |---|:---:|:---:|
@@ -74,7 +74,7 @@ To answer it, every product is compared against its own **90-day average price**
 
 ---
 
-## Method
+## 🙂‍↔️ Method
 
 **Advertised discount** = (MRP − current price) / MRP
 
@@ -93,7 +93,7 @@ To answer it, every product is compared against its own **90-day average price**
 
 ---
 
-## Workflow
+## 🤖 Workflow
 
 ```
 Amazon.in + Keepa  →  Excel (data entry)  →  MySQL  →  SQL analysis
@@ -111,7 +111,7 @@ Amazon.in + Keepa  →  Excel (data entry)  →  MySQL  →  SQL analysis
 | **4. Python** | Rebuilt the calculations with Pandas and NumPy, ran data quality checks, and created charts with Matplotlib. |
 | **5. Excel dashboard** | Exported the SQL output to CSV, imported it into Excel with Power Query, and built a dashboard with KPI cards and 4 charts. |
 
-### Sample SQL
+### 🐬Sample SQL
 
 ```sql
 SELECT verdict, COUNT(*) AS products
@@ -129,27 +129,7 @@ GROUP BY verdict;
 
 ---
 
-## Repository Structure
-
-```
-ecommerce-pricing-analytics/
-├── data/
-│   ├── price_history_analysis.xlsx    # Data + Excel dashboard
-│   └── Dashboard.pdf                  # Dashboard export
-├── sql/
-│   └── Analysis_queries.sql           # MySQL queries
-├── python/
-│   └── fake_discount_analysis.ipynb   # Pandas, NumPy, Matplotlib analysis
-├── images/
-│   ├── dashboard.png
-│   ├── verdict_count.png
-│   └── category_chart.png
-└── README.md
-```
-
----
-
-## Tools
+## 🛠️Tools
 
 | | |
 |---|---|
@@ -160,7 +140,7 @@ ecommerce-pricing-analytics/
 
 ---
 
-## Limitations
+## 🙌Limitations
 
 This is an independent project, and the results should be read with these points in mind:
 
@@ -172,7 +152,7 @@ This is an independent project, and the results should be read with these points
 
 ---
 
-## About
+## 😀About
 
 Built by **Kugan J** as an independent data analytics project.
 
