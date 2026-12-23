@@ -42,8 +42,10 @@ To answer it, every product is compared against its own **90-day average price**
 
 ## 💕Key Findings 
 
-<div align="center">
- ### Statistical Tests(Hypothesis Testing)
+<div align="left">
+  
+ ### Statistical Tests (Hypothesis Testing)
+
 
 | Test | Method | Finding | p-value |
 |---|---|---|---|
