@@ -10,7 +10,8 @@
 ![Python](https://img.shields.io/badge/Python-171717?style=for-the-badge&logo=python&logoColor=FFF21A)
 ![Pandas](https://img.shields.io/badge/Pandas-171717?style=for-the-badge&logo=pandas&logoColor=A66BFF)
 ![Excel](https://img.shields.io/badge/Excel-171717?style=for-the-badge&logo=microsoftexcel&logoColor=A66BFF)
-
+![Generative AI](https://img.shields.io/badge/Gen%20AI-171717?style=for-the-badge&logo=googlegemini&logoColor=A66BFF)
+![Streamlit](https://img.shields.io/badge/Streamlit-171717?style=for-the-badge&logo=streamlit&logoColor=A66BFF)
 <br>
 
 
