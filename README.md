@@ -138,7 +138,13 @@ FROM (
 ) t
 GROUP BY verdict;
 ```
+## 🤖 SQL AI Assistant
 
+Ask a question in plain English. Gemini writes a MySQL query, and the Streamlit app runs it and shows the result. Only SELECT queries are allowed.
+
+![App](app_sql.png)
+
+**Run it:** `pip install -r requirements.txt`, add a `.env` file (GEMINI_API_KEY, MODEL, DB_USER, DB_PASSWORD, DB_NAME), then `streamlit run app.py`
 ---
 
 ## 🛠️Tools
@@ -149,13 +155,15 @@ GROUP BY verdict;
 | **Analysis** | Python (Pandas, NumPy, Matplotlib), Jupyter Notebook |
 | **Dashboard** | Excel (Power Query, formulas, charts) |
 | **Data sources** | Amazon.in product pages, Keepa price history |
-
+| Statistics | Hypothesis testing (Wilcoxon, Mann-Whitney U, Binomial) |
+| AI | Gemini API, Streamlit |
 ---
 
 ## 🙌Limitations
 
 This is an independent project, and the results should be read with these points in mind:
 
+- **AI queries can be wrong.** Check the generated SQL before trusting a result.
 - **Single-day snapshot.** Prices were collected on 04-Dec-2026. Price history comes from Keepa rather than daily tracking.
 - **Small sample.** 33 products from one marketplace (Amazon.in). The results do not describe all of Amazon.
 - **Reference price.** The 90-day average is used as the "usual" price. A different reference (for example the 30-day lowest) would give different numbers.
