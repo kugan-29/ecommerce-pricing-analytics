@@ -43,6 +43,15 @@ To answer it, every product is compared against its own **90-day average price**
 ## 💕Key Findings 
 
 <div align="center">
+ ### Statistical Tests(Hypothesis Testing)
+
+| Test | Method | Finding | p-value |
+|---|---|---|---|
+| Advertised vs real discount | Wilcoxon signed-rank | 38.0% vs 0.9% | < 0.001 |
+| Fashion vs other categories | Mann-Whitney U | 8.4% vs -2.3% real discount | 0.004 |
+| Misleading share above 50% | Binomial test | 27 of 32 (84%) | < 0.001 |
+
+> Group comparisons on 33 hand-selected products, not a randomized A/B experiment. 
 
 | Products analysed | Avg. advertised discount | Avg. real discount | Inflation gap | Not reflected in price trend |
 |:---:|:---:|:---:|:---:|:---:|
