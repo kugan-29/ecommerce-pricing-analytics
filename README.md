@@ -113,6 +113,8 @@ Amazon.in + Keepa  →  Excel (data entry)  →  MySQL  →  SQL analysis
                                      Python (Pandas, NumPy, Matplotlib)
                                                     ↘
                               CSV export  →  Excel (Power Query)  →  Dashboard
+AI Assistant:
+Question (English) → Gemini API → SQL query → MySQL → Streamlit result
 ```
 
 | Stage | What was done |
@@ -122,6 +124,8 @@ Amazon.in + Keepa  →  Excel (data entry)  →  MySQL  →  SQL analysis
 | **3. SQL (MySQL)** | Loaded data into `price_snapshot`; calculated advertised and real discounts, category averages, top 5 gaps and verdicts using `CASE` and `GROUP BY`. |
 | **4. Python** | Rebuilt the calculations with Pandas and NumPy, ran data quality checks, and created charts with Matplotlib. |
 | **5. Excel dashboard** | Exported the SQL output to CSV, imported it into Excel with Power Query, and built a dashboard with KPI cards and 4 charts. |
+| **6. Hypothesis testing** | Ran Wilcoxon signed-rank, Mann-Whitney U and binomial tests on the discount findings. |
+| **7. SQL AI assistant** | Built a Streamlit app that uses the Gemini API to turn English questions into SELECT queries. |
 
 ### 🐬Sample SQL
 
