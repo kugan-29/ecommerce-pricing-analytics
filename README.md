@@ -5,13 +5,11 @@
 <br>
 
 
-
 ![MySQL](https://img.shields.io/badge/MySQL-171717?style=for-the-badge&logo=mysql&logoColor=FFF21A)
 ![Python](https://img.shields.io/badge/Python-171717?style=for-the-badge&logo=python&logoColor=FFF21A)
 ![Pandas](https://img.shields.io/badge/Pandas-171717?style=for-the-badge&logo=pandas&logoColor=A66BFF)
 ![Excel](https://img.shields.io/badge/Excel-171717?style=for-the-badge&logo=microsoftexcel&logoColor=A66BFF)
 ![Generative AI](https://img.shields.io/badge/Gen%20AI-171717?style=for-the-badge&logo=googlegemini&logoColor=A66BFF)
-![Streamlit](https://img.shields.io/badge/Streamlit-171717?style=for-the-badge&logo=streamlit&logoColor=A66BFF)
 <br>
 
 
@@ -28,7 +26,19 @@
 </div>
 
 ---
+## 🤖 SQL AI Assistant
 
+Ask a question in plain English. Gemini writes a MySQL query, a safety check validates it, and it runs on the data. The full code is in [`Sql_Ai_Assistant.ipynb`](Sql_Ai_Assistant.ipynb).
+
+**Demo**
+
+https://github.com/user-attachments/assets/bd2818a4-e9f7-42fd-9efa-e447d1d3207c
+
+**Safety:** only single `SELECT` queries run; `DROP`, `DELETE` and `UPDATE` are blocked, and a read-only MySQL user is used.
+
+Tested on 15 questions: 15 / 15 correct.
+
+---
 ## 🤔The Question 
 
 Online stores show big "% OFF" tags. Those tags are calculated against the **MRP**, which does not always reflect what the product has actually been selling for.
@@ -114,7 +124,7 @@ Amazon.in + Keepa  →  Excel (data entry)  →  MySQL  →  SQL analysis
                                                     ↘
                               CSV export  →  Excel (Power Query)  →  Dashboard
 AI Assistant:
-Question (English) → Gemini API → SQL query → MySQL → Streamlit result
+Question (English) → Gemini API → SQL query → MySQL → Demo
 ```
 
 | Stage | What was done |
@@ -125,7 +135,7 @@ Question (English) → Gemini API → SQL query → MySQL → Streamlit result
 | **4. Python** | Rebuilt the calculations with Pandas and NumPy, ran data quality checks, and created charts with Matplotlib. |
 | **5. Excel dashboard** | Exported the SQL output to CSV, imported it into Excel with Power Query, and built a dashboard with KPI cards and 4 charts. |
 | **6. Hypothesis testing** | Ran Wilcoxon signed-rank, Mann-Whitney U and binomial tests on the discount findings. |
-| **7. SQL AI assistant** | Built a Streamlit app that uses the Gemini API to turn English questions into SELECT queries. |
+| **7. SQL AI assistant** | Built a SQL AI Assistant that uses the Gemini API to turn English questions into SELECT queries. |
 
 ### 🐬Sample SQL
 
@@ -142,15 +152,6 @@ FROM (
 ) t
 GROUP BY verdict;
 ```
-## 🤖 SQL AI Assistant
-
-Ask a question in plain English. Gemini writes a MySQL query, and the Streamlit app runs it and shows the result. Only SELECT queries are allowed.
-
-![App](app_sql.png)
-
-**Run it:** `pip install -r requirements.txt`, add a `.env` file (GEMINI_API_KEY, MODEL, DB_USER, DB_PASSWORD, DB_NAME), then `streamlit run app.py`
----
-
 ## 🛠️Tools
 
 | | |
@@ -160,7 +161,7 @@ Ask a question in plain English. Gemini writes a MySQL query, and the Streamlit 
 | **Dashboard** | Excel (Power Query, formulas, charts) |
 | **Data sources** | Amazon.in product pages, Keepa price history |
 | Statistics | Hypothesis testing (Wilcoxon, Mann-Whitney U, Binomial) |
-| AI | Gemini API, Streamlit |
+| GEN AI | Gemini API |
 ---
 
 ## 🙌Limitations
